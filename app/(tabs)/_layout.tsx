@@ -52,7 +52,7 @@ const TabLayout = () => {
             name={tab.name} 
             options={{title: tab.title,
                 tabBarIcon: ({ focused }) => (
-                    <TabIcon focused={focused} icon={tab.icons} />
+                    <TabIcon focused={focused} icon={tab.icon} />
                 )
             }} />
         ) )}
